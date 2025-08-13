@@ -1,0 +1,27 @@
+from selenium.webdriver.common.by import By
+
+class MainPageLocators:
+    PERSONAL_ACCOUNT = (By.XPATH, "//p[contains(text(),'Личный Кабинет')]")
+    CONSTRUCTOR_BUTTON = (By.XPATH, "//p[contains(text(),'Конструктор')]")
+    ORDERS_FEED = (By.XPATH, "//p[contains(text(),'Лента Заказов')]")
+    TITLE_ORDERS_FEED = (By.XPATH, "//h1[contains(text(),'Лента заказов')]")
+    COLLECT_BURGER = (By.XPATH, "//h1[contains(text(),'Соберите бургер')]")
+    BULKA_IMAGE = (By.XPATH, "//img[@alt='Флюоресцентная булка R2-D3']")
+    UPPER_PLACE_FOR_INGREDIENT = (By.XPATH, "//span[contains(text(),'Перетяните булочку сюда')]")
+    INGREDIENT_DETAILS = (By.XPATH, "//h2[contains(text(),'Детали ингредиента')]")
+    CROSS_BUTTON = (By.XPATH, "//section[@class='Modal_modal_opened__3ISw4 Modal_modal__P3_V5']//button[@type='button']//*[name()='svg']")
+    INGREDIENT_MODAL_WINDOW = (By.XPATH, "//div[@class='Modal_modal__container__Wo2l_']")
+    COUNTER_OF_INGREDIENT = (By.XPATH, "//p[@class='counter_counter__num__3nue1']")
+    ORDER_IN_ORDERS_FEED = (By.XPATH, "//div[@class='OrderHistory_textBox__3lgbs mb-6']")
+    PLACE_AN_ORDER_BUTTON = (By.XPATH, "//button[contains(text(),'Оформить заказ')]")
+    CREATED_ORDER_NUMBER = (By.XPATH, "//h2[@class='Modal_modal__title_shadow__3ikwq Modal_modal__title__2L34m text text_type_digits-large mb-8']")
+    STATUS_OF_CREATED_ORDER = (By.XPATH, "//p[contains(text(),'Ваш заказ начали готовить')]")
+
+    CROSS_BUTTON_IN_ORDER_WINDOW = (By.XPATH, "//button[contains(@class, 'Modal_modal__close_modified__3V5XS')]")
+    ORDER_LOCATOR = (By.XPATH, "//a[@class='OrderHistory_link__1iNby']")
+    TITLE_COMPOUND = (By.XPATH, "//a[@class='OrderHistory_link__1iNby']")
+    TOTAL_COUNTER_OF_ORDERS = (By.XPATH, "//p[text()='Выполнено за все время:']/following-sibling::p")
+    TODAY_COUNTER_OF_ORDERS = (By.XPATH, "//p[text()='Выполнено за сегодня:']/following-sibling::p")
+    TITLE_9999 = (By.XPATH, "//*[contains(text(), '9999')]")
+    ORDER_HISTORY_BUTTON = (By.XPATH, "//a[contains(text(),'История заказов')]")
+    TITLE_IN_WORK = (By.XPATH, "//p[contains(text(), 'В работе')]")
